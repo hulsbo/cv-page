@@ -1,15 +1,16 @@
 #!/usr/bin/env bash
-# Build mailman.html from mailman.xml + mailman.xsl
+# XML → HTML for mailman CVs
+#   Swedish: ./convert-mailman.sh mailman.translated.sv-SE.xml  → mailman.sv.html
+#   English: ./convert-mailman.sh                              → mailman.html
 set -euo pipefail
 cd "$(dirname "$0")"
 
 XML="${1:-mailman.xml}"
 XSL="mailman.xsl"
-# Default output: mailman.html, or mailman.sv.html when input is mailman.sv.xml
 if [[ -n "${2:-}" ]]; then
   OUT="$2"
-elif [[ "$XML" == *.sv.xml ]]; then
-  OUT="${XML%.xml}.html"
+elif [[ "$XML" == *sv* ]]; then
+  OUT="mailman.sv.html"
 else
   OUT="mailman.html"
 fi

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Source of truth for mailman.html. Translate this file, then run: ./convert-mailman.sh -->
+<!-- English source for mailman.html. Edit this file, then: ./convert-mailman.sh mailman.xml -->
 <curriculumVitae variant="mailman" xml:lang="en">
 	<meta>
 		<title>Curriculum Vitae - Oskar Huledal (Mailman / Distribution)</title>
@@ -91,9 +91,19 @@
 	<education>
 		<sectionTitle>EDUCATION</sectionTitle>
 		<degree>
-			<title>BSc: Product development and Innovation management</title>
+			<title>BEng: Product development and Innovation management</title>
 			<period>2016 – 2019</period>
 			<issuer>Högskolan i Halmstad</issuer>
+			<summary>
+				<p>Degree 180 credits; <b>247.5 credits</b> in total including further courses in mechanical engineering (maskiningenjör). Grade average <b>4.32</b> (scale 3–5, credit-weighted over numerically graded courses).</p>
+			</summary>
+		</degree>
+		<degree>
+			<title>Upper secondary diploma: Natural Science Programme, music variant (4NAMUSVE)</title>
+			<period>2014</period>
+			<summary>
+				<p>Complete diploma, 2500 credits. Grade average (jämförelsetal) <b>15.57</b>. Admission score (meritvärde) <b>18.07</b> (merit points 2.5 of max 2.5 from English 7, Spanish 3 and Mathematics 2–4).</p>
+			</summary>
 		</degree>
 	</education>
 </curriculumVitae>

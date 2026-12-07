@@ -162,16 +162,23 @@
 								<xsl:for-each select="education/degree">
 									<div>
 										<div class="flex justify-between mb-1 mt-5 gap-4">
-											<h2 class="capitalize font-extralight italic">
+											<h2 class="font-extralight italic">
 												<xsl:value-of select="title"/>
 											</h2>
 											<h2 class="font-extralight whitespace-nowrap">
 												<xsl:value-of select="period"/>
 											</h2>
 										</div>
-										<h4>
-											<xsl:value-of select="issuer"/>
-										</h4>
+										<xsl:if test="issuer != ''">
+											<h4>
+												<xsl:value-of select="issuer"/>
+											</h4>
+										</xsl:if>
+										<xsl:for-each select="summary/p">
+											<p class="text-justify my-2">
+												<xsl:apply-templates/>
+											</p>
+										</xsl:for-each>
 									</div>
 								</xsl:for-each>
 							</div>
