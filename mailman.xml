@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source of truth for mailman.html. Translate this file, then run: ./convert-mailman.sh -->
+<curriculumVitae variant="mailman" xml:lang="en">
+	<meta>
+		<title>Curriculum Vitae - Oskar Huledal (Mailman / Distribution)</title>
+		<photo src="./src/graphics/meinpolo_softend.png"/>
+		<css href="./src/output.css"/>
+		<favicon href="/bp_icon.ico"/>
+	</meta>
+
+	<personalInfo>
+		<name>Oskar Huledal</name>
+		<role>Seeking role as mailman / delivery</role>
+		<location href="https://maps.google.com/?q=57.70887,11.97&amp;ll=51,1.8&amp;z=5">Göteborg, Sweden</location>
+		<linkedin href="https://www.linkedin.com/in/oskar-huledal/">LinkedIn</linkedin>
+	</personalInfo>
+
+	<!-- Sidebar: only scan tags not already covered as prose in profile / experience -->
+	<competences>
+		<sectionTitle>COMPETENCES</sectionTitle>
+		<competenceGroup name="LICENSES &amp; VEHICLES">
+			<item>B-körkort (manual)</item>
+			<item>Truck license TLP10</item>
+			<item>Skåpbil + trailer</item>
+		</competenceGroup>
+		<competenceGroup name="LANGUAGES">
+			<item>Swedish - Native</item>
+			<item>English - Professional</item>
+			<item>French - Conversational</item>
+		</competenceGroup>
+	</competences>
+
+	<!-- Quick read: full pitch once. Details/proof live under experience. -->
+	<profile>
+		<sectionTitle>PROFILE</sectionTitle>
+		<highlight>Experience in picking and packing, pallet building, store delivery and hands-on boat-yard work. Used to high tempo, accuracy under time pressure, and getting goods to the right place.</highlight>
+		<highlight>Physically enduring: half marathon PB 1:22:00, former 18 km bike commute to warehouse shifts, morning person used to long shifts.</highlight>
+		<highlight>Earlier logistics and boat-yard jobs suited me best. Now looking for a lasting role as mailman with outdoor work and early starts.</highlight>
+	</profile>
+
+	<professionalExperience>
+		<sectionTitle>PROFESSIONAL EXPERIENCE</sectionTitle>
+
+		<position>
+			<title>Picking &amp; packing @ Martin &amp; Servera, Halmstad</title>
+			<period>Apr – Jul 2016</period>
+			<summary>
+				<p>Responsible for picking and packing food pallets (<i>matburar</i>) in foodservice logistics. Commuted 18 km each way by bike.</p>
+			</summary>
+			<item>Chose efficient routes inside the warehouse and organised pallet space so goods were easy to overview and count at QA check-out.</item>
+			<item>Built speed with packing tape and carton packing; consistently met packing targets.</item>
+			<item>Selected for overtime and night shifts, including shifts of up to 13 hours.</item>
+			<item>Completed internal truck training and earned truck license <b>TLP10</b> with full score on the theory exam.</item>
+		</position>
+
+		<position>
+			<title>Logistics &amp; warehouse @ Randstad AB</title>
+			<period>Sep 2015 – ~Mar 2016</period>
+			<summary>
+				<p>Staffing assignments in retail logistics and packing.</p>
+			</summary>
+			<item><b>Mall of Scandinavia (Sep 2015 – Jan 2016):</b> delivered pallets of fragile goods, food and general merchandise to stores using TLP10 trucks inside the mall.</item>
+			<item><b>Packing warehouse (~1–2 months):</b> packed hair products and stacked them in mail pallets / cages for distribution.</item>
+			<item><b>Scornia:</b> appointed to the assembly line with QA checks and simpler fitting work.</item>
+		</position>
+
+		<position>
+			<title>Boat serviceman @ Arcona Yachts</title>
+			<period>Mar – Jul 2015</period>
+			<summary>
+				<p>Hands-on yard work at high tempo with clear delivery deadlines before handovers and launches.</p>
+			</summary>
+			<item>Yacht rig fitting, hull painting, maintenance and cleaning.</item>
+			<item>Frequent driving of skåpbil with trailer for industrial waste disposal and to help with a facility move to a new location.</item>
+		</position>
+
+		<position>
+			<title>Technical communication &amp; software engineering</title>
+			<period>2021 – ongoing</period>
+			<summary>
+				<p>Later career in technical communication and software/AI (SEMCON, Simonsoft, own company BotPilots AB). The IT sector is heavily disrupted by AI.</p>
+			</summary>
+		</position>
+	</professionalExperience>
+
+	<physicalOutdoor>
+		<sectionTitle>PHYSICAL &amp; OUTDOOR</sectionTitle>
+		<item>300 km solo kayak expedition along Sweden's west coast (Varberg to Kosteröarna).</item>
+	</physicalOutdoor>
+
+	<education>
+		<sectionTitle>EDUCATION</sectionTitle>
+		<degree>
+			<title>BSc: Product development and Innovation management</title>
+			<period>2016 – 2019</period>
+			<issuer>Högskolan i Halmstad</issuer>
+		</degree>
+	</education>
+</curriculumVitae>

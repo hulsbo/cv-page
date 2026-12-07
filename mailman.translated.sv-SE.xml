@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source of truth for mailman.html. Translate this file, then run: ./convert-mailman.sh -->
+<curriculumVitae variant="mailman" xml:lang="sv">
+	<meta>
+		<title>CV - Oskar Huledal (Brevbärare)</title>
+		<photo src="./src/graphics/meinpolo_softend.png"/>
+		<css href="./src/output.css"/>
+		<favicon href="/bp_icon.ico"/>
+	</meta>
+
+	<personalInfo>
+		<name>Oskar Huledal</name>
+		<role>Söker tjänst som brevbärare</role>
+		<location href="https://maps.google.com/?q=57.70887,11.97&amp;ll=51,1.8&amp;z=5">Göteborg, Sverige</location>
+		<linkedin href="https://www.linkedin.com/in/oskar-huledal/">LinkedIn</linkedin>
+	</personalInfo>
+
+	<!-- Sidebar: only scan tags not already covered as prose in profil / yrkeserfarenhet -->
+	<competences>
+		<sectionTitle>KOMPETENSER</sectionTitle>
+		<competenceGroup name="KÖRKORT &amp; FORDON">
+			<item>B-körkort (manuell)</item>
+			<item>Truckkort TLP10</item>
+			<item>Skåpbil med släp</item>
+		</competenceGroup>
+		<competenceGroup name="SPRÅK">
+			<item>Svenska – modersmål</item>
+			<item>Engelska – professionell nivå</item>
+			<item>Franska – konversationsnivå</item>
+		</competenceGroup>
+	</competences>
+
+	<!-- Quick read: full pitch once. Details/proof live under yrkeserfarenhet. -->
+	<profile>
+		<sectionTitle>PROFIL</sectionTitle>
+		<highlight>Erfarenhet av plock och pack, pallbygge, butiksleveranser och praktiskt varvsarbete.</highlight>
+		<highlight>Van vid högt tempo, noggrannhet och tidspress.</highlight>
+		<highlight>Fysiskt uthållig, morgonpigg och van vid långa arbetspass.</highlight>
+		<highlight>Älskar att jobba utomhus med ett arbete som aktiverar mig, mentalt och fysiskt.</highlight>
+	</profile>
+
+	<professionalExperience>
+		<sectionTitle>YRKESERFARENHET</sectionTitle>
+
+		<position>
+			<title>Plock och pack på Martin &amp; Servera, Halmstad</title>
+			<period>apr – jul 2016</period>
+			<summary>
+				<p>Ansvarade för plock och pack av <i>matburar</i> inom storkökslogistik.</p>
+			</summary>
+			<item>Körde dagligen låglyftstruck med effektiv ruttplanering utifrån plocklistor.</item>
+			<item>Organiserade varorna i buren för enkelare kvalitetskontroll.</item>
+			<item>Arbetade upp en hög hastighet; uppnådde konsekvent uppsatta packmål.</item>
+			<item>Valdes ut för övertid och nattpass, med arbetspass på upp till 13 timmar.</item>
+			<item>Pendlade 18 km enkel väg med cykel.</item>
+			<item>Genomförde intern truckutbildning och tog truckkort <b>TLP10</b> med full poäng på teoriprovet.</item>
+		</position>
+
+		<position>
+			<title>Logistik och lager hos Randstad AB</title>
+			<period>sep 2015 – ca mar 2016</period>
+			<summary>
+				<p>Bemanningsuppdrag inom detaljhandelslogistik och packning.</p>
+			</summary>
+			<item><b>Mall of Scandinavia (sep 2015 – jan 2016):</b> körde varupallar med TLP10-truck till butiker inuti köpcentrumet.</item>
+			<item><b>Packlager (ca 1–2 månader):</b> packade hårvårdsprodukter och staplade dem i postpallar/pallburar för distribution.</item>
+			<item><b>Scania:</b> arbete vid monteringslinje med kvalitetskontroller och enklare monteringsarbete.</item>
+		</position>
+
+		<position>
+			<title>Båtservicetekniker hos Arcona Yachts</title>
+			<period>mar – jul 2015</period>
+			<summary>
+				<p>Praktiskt varvsarbete i högt tempo med tydliga leveransdeadlines inför överlämningar och sjösättningar.</p>
+			</summary>
+			<item>Riggarbeten, skrovmålning, underhåll och rengöring av yachter.</item>
+			<item>Körde regelbundet skåpbil med släp för inköp, hantering av industriavfall samt vid flytt av verksamhet till ny lokal.</item>
+		</position>
+
+		<position>
+			<title>Teknisk kommunikation och mjukvaruutveckling</title>
+			<period>2021 – pågående</period>
+			<summary>
+				<p>Senare yrkeskarriär inom teknisk kommunikation och mjukvara/AI (SEMCON, Simonsoft, egna företaget BotPilots AB).</p>
+			</summary>
+		</position>
+	</professionalExperience>
+
+	<physicalOutdoor>
+		<sectionTitle>FYSISKT &amp; UTOMHUS</sectionTitle>
+		<item>Älskar att springa. Personbästa på halvmaraton är 01:22:00.</item>
+		<item>Utförde en solokajaktur på 300 km längs svenska västkusten (Varberg till Kosteröarna).</item>
+	</physicalOutdoor>
+
+	<education>
+		<sectionTitle>UTBILDNING</sectionTitle>
+		<degree>
+			<title>Kandidatexamen: Produktutveckling och innovationsledning</title>
+			<period>2016 – 2019</period>
+			<issuer>Högskolan i Halmstad</issuer>
+		</degree>
+	</education>
+</curriculumVitae>
