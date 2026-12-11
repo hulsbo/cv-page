@@ -386,7 +386,12 @@
 							<p class="text-justify my-2">
 								After several years of formal studies, I realized my drive was better aligned with hands-on, creative,
 								and self-directed learning. I chose to pause academic studies to pursue independent projects and
-								personal growth.
+								personal growth for some months.
+							</p>
+							<p class="text-justify my-2" data-cv-hide="projects">
+								During these months, I taught myself guitar, gave private mathematics tutoring online,
+								renovated a composite sailing canoe for open water use, designed and manufactured a foldable canoe trailer in stainless steel,
+								and completed a 300 km solo kayak expedition along Sweden's west coast (Varberg to Kosteröarna).
 							</p>
 						</div>
 						<div class="hidden" data-cv-show="projects">
@@ -528,6 +533,9 @@
 				if (!params.has("projects")) return;
 				document.querySelectorAll('[data-cv-show="projects"]').forEach(function (el) {
 					el.classList.remove("hidden");
+				});
+				document.querySelectorAll('[data-cv-hide="projects"]').forEach(function (el) {
+					el.classList.add("hidden");
 				});
 			})();
 		</script>
